@@ -1,204 +1,32 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     font-family: Arial, sans-serif;
-    color: #253247;
-    background: #ffffff;
+    margin: 0;
+    background-color: #f8f9fa;
 }
 
-/* Navbar */
-.navbar {
-    padding: 18px 0;
-    border-bottom: 1px solid #eeeeee;
-}
-
-.navbar-brand {
-    font-size: 22px;
-    font-weight: 700;
-    color: #172b4d;
-}
-
-
-.nav-link {
-    color: #455468;
-    font-weight: 500;
-    margin-left: 12px;
-}
-
-.nav-link:hover {
-    color: #3478c8;
-}
-
-/* Buttons */
-.btn-primary {
-    background: #2869ad;
-    border-color: #2869ad;
-    border-radius: 5px;
-    padding: 10px 22px;
-}
-
-.btn-primary:hover {
-    background: #1c528c;
-    border-color: #1c528c;
-}
-
-/* Hero Section */
 .hero-section {
-    background: #f5f8fc;
-    padding: 85px 0;
-}
-
-.hero-subtitle {
-    color: #3478c8;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    margin-bottom: 18px;
+    background-color: #e9f2ff;
+    padding: 100px 20px;
 }
 
 .hero-section h1 {
-    font-size: 52px;
-    line-height: 1.2;
-    font-weight: 700;
-    color: #172b4d;
-    margin-bottom: 20px;
+    font-size: 42px;
+    font-weight: bold;
+    color: #212529;
 }
 
-.hero-section h1 span {
-    display: block;
-    color: #3478c8;
-}
-
-.hero-description {
-    color: #657286;
-    font-size: 16px;
-    line-height: 1.8;
-    max-width: 480px;
-    margin-bottom: 28px;
-}
-
-.hero-image {
-    width: 100%;
-    height: 360px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-/* Services */
-.services-section {
-    padding: 75px 0;
-}
-
-.section-heading p,
-.section-subtitle {
-    color: #3478c8;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-}
-
-.section-heading h2,
-.about-section h2 {
-    font-size: 34px;
-    font-weight: 700;
-    color: #172b4d;
-}
-
-.service-card {
-    height: 100%;
-    padding: 28px 22px;
-    border: 1px solid #e5eaf0;
-    border-radius: 8px;
-    transition: 0.2s ease;
-}
-
-.service-card:hover {
-    border-color: #3478c8;
-    transform: translateY(-4px);
-}
-
-.service-number {
-    width: 45px;
-    height: 45px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background: #eaf2fb;
-    color: #2869ad;
-    border-radius: 6px;
-    font-weight: 700;
-    margin-bottom: 20px;
-}
-
-.service-card h5 {
-    color: #172b4d;
+.hero-section p {
     font-size: 18px;
-    font-weight: 700;
-    margin-bottom: 12px;
+    margin: 20px 0;
 }
 
-.service-card p {
-    color: #718096;
-    font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 0;
+.card {
+    border: none;
+    border-radius: 12px;
+    height: 100%;
 }
 
-/* About */
-.about-section {
-    background: #f5f8fc;
-    padding: 75px 0;
-}
-
-.about-description {
-    color: #657286;
-    font-size: 16px;
-    line-height: 1.9;
-    margin-top: 20px;
-}
-
-/* Footer */
-.footer {
-    background: #172b4d;
-    color: #ffffff;
-    padding: 35px 0;
-}
-
-.footer p {
-    color: #c5d0df;
-    font-size: 14px;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-
-    .hero-section {
-        padding: 55px 0;
-    }
-
-    .hero-section h1 {
-        font-size: 38px;
-    }
-
-    .hero-image {
-        height: 260px;
-    }
-
-    .services-section,
-    .about-section {
-        padding: 55px 0;
-    }
-
-    .section-heading h2,
-    .about-section h2 {
-        font-size: 28px;
-    }
-
-    .navbar-nav {
-        padding-top: 15px;
-    }
+.bg-navy {
+    background-color: #001f3f;
+    /* Classic Navy Blue */
 }
