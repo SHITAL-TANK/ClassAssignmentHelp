@@ -1,60 +1,457 @@
-
 {% extends 'base.html' %}
 
 {% block title %}Home | Class Assignment Help{% endblock %}
 
 {% block content %}
 
-<section class="hero-section text-center">
+<!-- 1. Hero / Main Banner Section -->
+<section class="hero-section">
     <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7 text-center text-lg-start">
+                <span class="hero-badge d-inline-flex align-items-center gap-2 mb-3">
+                    <i class="bi bi-stars"></i>
+                    Academic Support Made Simple
+                </span>
 
-        <h1>Welcome to Class Assignment Help</h1>
+                <h1 class="hero-title mb-3">
+                    Achieve Better Grades with
+                    <span class="text-gradient">Class Assignment Help</span>
+                </h1>
 
-        <p>
-            Your trusted platform for academic support and assignment services.
-        </p>
+                <p class="hero-subtitle mb-4">
+                    Your trusted platform for academic support, project guidance, and assignment assistance.
+                    Explore services, view transparent pricing, and track your requests effortlessly in one place.
+                </p>
 
-        <a href="#" class="btn btn-primary btn-lg">
-            Explore Our Services
-        </a>
+                <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3 mb-4">
+                    <a href="{% url 'register' %}" class="btn btn-primary btn-lg px-4">
+                        <i class="bi bi-rocket-takeoff me-2"></i>Get Started
+                    </a>
+                    <a href="#services" class="btn btn-outline-primary btn-lg px-4">
+                        Explore Services
+                    </a>
+                    <a href="#pricing" class="btn btn-soft-primary btn-lg px-4">
+                        View Pricing
+                    </a>
+                </div>
 
+                <div class="hero-trust d-flex flex-wrap justify-content-center justify-content-lg-start gap-4">
+                    <div class="trust-item">
+                        <i class="bi bi-patch-check-fill text-success"></i>
+                        <span>Quality Guidance</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="bi bi-clock-history text-primary"></i>
+                        <span>On-Time Delivery</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="bi bi-shield-lock-fill text-info"></i>
+                        <span>100% Confidential</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="hero-visual-card">
+                    <div class="hero-card-header d-flex justify-content-between align-items-center mb-4">
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="status-dot"></span>
+                            <span class="fw-semibold small text-dark">Student Portal Preview</span>
+                        </div>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2">24/7 Active</span>
+                    </div>
+
+                    <div class="hero-stat-grid">
+                        <div class="hero-mini-card">
+                            <div class="mini-icon bg-primary-subtle text-primary">
+                                <i class="bi bi-journal-check"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Assignment Help</h6>
+                                <small class="text-muted">Structured academic support</small>
+                            </div>
+                        </div>
+
+                        <div class="hero-mini-card">
+                            <div class="mini-icon bg-success-subtle text-success">
+                                <i class="bi bi-code-square"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Project Guidance</h6>
+                                <small class="text-muted">Practical &amp; technical help</small>
+                            </div>
+                        </div>
+
+                        <div class="hero-mini-card">
+                            <div class="mini-icon bg-warning-subtle text-warning">
+                                <i class="bi bi-graph-up-arrow"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Live Tracking</h6>
+                                <small class="text-muted">Monitor request progress</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-card-footer mt-4 pt-3 border-top d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <span class="small text-muted">Already registered?</span>
+                        <a href="{% url 'login' %}" class="btn btn-sm btn-outline-primary rounded-pill px-3">
+                            Login to Account <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
-<section class="container py-5 text-center">
 
-    <h2>Our Services</h2>
+<!-- 2. Short Introduction Section -->
+<section class="section-padding bg-white" id="about">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <span class="section-eyebrow">About Our Platform</span>
+                <h2 class="section-title mt-2">
+                    Built to Simplify Student Academic Support
+                </h2>
+                <p class="section-text mt-3">
+                    Class Assignment Help is an academic support platform designed to help students access
+                    educational services easily. Whether you need guidance on coursework, technical projects,
+                    or structured assignment requirements, our platform brings everything together.
+                </p>
+                <p class="section-text mb-4">
+                    Students can explore available services, review transparent pricing, submit their requirements
+                    online, and track progress from start to finish through one unified dashboard.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{% url 'register' %}" class="btn btn-primary">
+                        Create Free Account
+                    </a>
+                    <a href="#how-it-works" class="btn btn-outline-secondary">
+                        See How It Works
+                    </a>
+                </div>
+            </div>
 
-    <p>
-        Explore our academic support services and get the assistance
-        you need for your assignments.
-    </p>
-
-    <div class="row mt-4">
-
-        <div class="col-md-4 mb-3">
-            <div class="card p-4 shadow-sm">
-                <h4>Assignment Help</h4>
-                <p>Get support with your academic assignments.</p>
+            <div class="col-lg-6">
+                <div class="row g-3">
+                    <div class="col-6">
+                        <div class="metric-card">
+                            <div class="metric-icon text-primary"><i class="bi bi-book-half"></i></div>
+                            <h3 class="metric-value">All Subjects</h3>
+                            <p class="metric-label mb-0">Broad academic &amp; technical coverage</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="metric-card">
+                            <div class="metric-icon text-success"><i class="bi bi-cash-coin"></i></div>
+                            <h3 class="metric-value">Clear Pricing</h3>
+                            <p class="metric-label mb-0">Know costs before you submit</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="metric-card">
+                            <div class="metric-icon text-warning"><i class="bi bi-lightning-charge-fill"></i></div>
+                            <h3 class="metric-value">Fast Turnaround</h3>
+                            <p class="metric-label mb-0">Aligned with your deadlines</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="metric-card">
+                            <div class="metric-icon text-info"><i class="bi bi-headset"></i></div>
+                            <h3 class="metric-value">24/7 Support</h3>
+                            <p class="metric-label mb-0">Responsive online assistance</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-
-        <div class="col-md-4 mb-3">
-            <div class="card p-4 shadow-sm">
-                <h4>Project Support</h4>
-                <p>Get assistance with academic projects.</p>
-            </div>
-        </div>
-
-        <div class="col-md-4 mb-3">
-            <div class="card p-4 shadow-sm">
-                <h4>Online Support</h4>
-                <p>Submit requirements and track your requests.</p>
-            </div>
-        </div>
-
     </div>
+</section>
 
+
+<!-- 3. Service Highlights Section -->
+<section class="section-padding section-soft" id="services">
+    <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+            <span class="section-eyebrow">Our Services</span>
+            <h2 class="section-title mt-2">Academic Services Tailored for You</h2>
+            <p class="section-text mt-2">
+                Explore our core services and find the exact academic support you need to succeed.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card h-100">
+                    <div class="feature-icon-box bg-primary-subtle text-primary">
+                        <i class="bi bi-file-earmark-text-fill"></i>
+                    </div>
+                    <h4 class="mt-4 mb-2">Assignment Help</h4>
+                    <p class="text-muted mb-4">
+                        Get structured academic assistance with assignment requirements, research tasks, and subject-specific coursework.
+                    </p>
+                    <a href="{% url 'register' %}" class="feature-link">
+                        Submit Assignment <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card h-100">
+                    <div class="feature-icon-box bg-success-subtle text-success">
+                        <i class="bi bi-laptop-fill"></i>
+                    </div>
+                    <h4 class="mt-4 mb-2">Project Support</h4>
+                    <p class="text-muted mb-4">
+                        Receive step-by-step guidance and practical support for academic projects, coding tasks, and presentations.
+                    </p>
+                    <a href="{% url 'register' %}" class="feature-link">
+                        Start a Project <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-12 col-lg-4">
+                <div class="feature-card h-100">
+                    <div class="feature-icon-box bg-info-subtle text-info">
+                        <i class="bi bi-cloud-check-fill"></i>
+                    </div>
+                    <h4 class="mt-4 mb-2">Online Support &amp; Tracking</h4>
+                    <p class="text-muted mb-4">
+                        Upload your requirements online anytime and track your service requests through a clear status workflow.
+                    </p>
+                    <a href="{% url 'login' %}" class="feature-link">
+                        Track Your Request <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 4. Benefits Section -->
+<section class="section-padding bg-white" id="benefits">
+    <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+            <span class="section-eyebrow">Why Choose Us</span>
+            <h2 class="section-title mt-2">Designed for Student Convenience</h2>
+            <p class="section-text mt-2">
+                We focus on clarity, reliability, and ease of use at every step of your journey.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon">
+                        <i class="bi bi-ui-checks-grid"></i>
+                    </div>
+                    <h5 class="mt-3 mb-2">Easy to Use</h5>
+                    <p class="text-muted mb-0">
+                        Clean website navigation and a straightforward request submission process that works on any device.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon">
+                        <i class="bi bi-tag-fill"></i>
+                    </div>
+                    <h5 class="mt-3 mb-2">Transparent Pricing</h5>
+                    <p class="text-muted mb-0">
+                        Explore service pricing upfront before submitting your requirements—no hidden surprises.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon">
+                        <i class="bi bi-activity"></i>
+                    </div>
+                    <h5 class="mt-3 mb-2">Real-Time Request Tracking</h5>
+                    <p class="text-muted mb-0">
+                        Keep track of your submitted requests and stay updated on progress through your customer panel.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 5. Process Explanation (How It Works) -->
+<section class="section-padding section-soft" id="how-it-works">
+    <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+            <span class="section-eyebrow">How It Works</span>
+            <h2 class="section-title mt-2">Four Simple Steps to Get Started</h2>
+            <p class="section-text mt-2">
+                From creating your account to tracking completion, the process is fast and intuitive.
+            </p>
+        </div>
+
+        <div class="row g-4 process-row">
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card h-100">
+                    <div class="step-number">01</div>
+                    <h5 class="mt-3 mb-2">Register</h5>
+                    <p class="text-muted mb-0">
+                        Create your free customer account in seconds to access the student portal.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card h-100">
+                    <div class="step-number">02</div>
+                    <h5 class="mt-3 mb-2">Explore</h5>
+                    <p class="text-muted mb-0">
+                        Browse available academic services and review transparent pricing options.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card h-100">
+                    <div class="step-number">03</div>
+                    <h5 class="mt-3 mb-2">Submit</h5>
+                    <p class="text-muted mb-0">
+                        Upload your assignment requirements, subject details, and deadline.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="step-card h-100">
+                    <div class="step-number">04</div>
+                    <h5 class="mt-3 mb-2">Track</h5>
+                    <p class="text-muted mb-0">
+                        Monitor the progress of your request anytime from your account dashboard.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 6. Pricing Call-to-Action Section -->
+<section class="section-padding bg-white" id="pricing">
+    <div class="container">
+        <div class="pricing-banner">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-8 text-center text-lg-start">
+                    <span class="badge bg-white text-primary fw-semibold px-3 py-2 rounded-pill mb-3">
+                        Student-Friendly Rates
+                    </span>
+                    <h2 class="text-white fw-bold mb-2">Affordable &amp; Transparent Pricing</h2>
+                    <p class="text-white-50 mb-0 fs-6">
+                        Explore our available services and check pricing details before placing your request.
+                        Designed to fit student budgets without compromising on quality.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-flex flex-column flex-sm-row flex-lg-column gap-2 justify-content-center">
+                        <a href="{% url 'register' %}" class="btn btn-light btn-lg fw-semibold text-primary">
+                            Get Started Now <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                        <a href="{% url 'login' %}" class="btn btn-outline-light">
+                            Existing User? Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 7. FAQ Preview Section -->
+<section class="section-padding section-soft" id="faq">
+    <div class="container">
+        <div class="section-header text-center mx-auto mb-5">
+            <span class="section-eyebrow">FAQs</span>
+            <h2 class="section-title mt-2">Frequently Asked Questions</h2>
+            <p class="section-text mt-2">
+                Quick answers to common questions about using Class Assignment Help.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion custom-accordion" id="faqAccordion">
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faqHeadingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+                                How can I submit an assignment request?
+                            </button>
+                        </h2>
+                        <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                You can register for a customer account, explore the available services, and submit your assignment requirements and deadline directly through the platform.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faqHeadingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                                Can I check service pricing before ordering?
+                            </button>
+                        </h2>
+                        <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. Our platform provides transparent pricing information so you can review estimated costs before submitting your request.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faqHeadingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                                Can I track the status of my request?
+                            </button>
+                        </h2>
+                        <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. Once logged in, customers can track their submitted requests and view progress updates through the user panel.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- 8. Contact Call-to-Action Section -->
+<section class="section-padding bg-white" id="contact-cta">
+    <div class="container">
+        <div class="contact-cta-box text-center mx-auto">
+            <span class="section-eyebrow">Need Academic Assistance?</span>
+            <h2 class="section-title mt-2">Ready to Get Started with Your Assignment?</h2>
+            <p class="section-text mt-3 mb-4 mx-auto" style="max-width: 600px;">
+                Create your account today or reach out to our support team for guidance on our services and process.
+            </p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                <a href="{% url 'register' %}" class="btn btn-primary btn-lg px-4">
+                    <i class="bi bi-person-plus me-2"></i>Register Now
+                </a>
+                <a href="mailto:support@classassignmenthelp.com" class="btn btn-outline-primary btn-lg px-4">
+                    <i class="bi bi-envelope me-2"></i>Contact Support
+                </a>
+            </div>
+        </div>
+    </div>
 </section>
 
 {% endblock %}

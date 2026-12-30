@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block title %}Register | Class Assignment Help{% endblock %}
+
+{% block content %}
+<section class="auth-section py-5">
+    <div class="container py-3">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="auth-card p-4 p-sm-5">
+                    <div class="text-center mb-4">
+                        <div class="auth-icon mx-auto mb-3">
+                            <i class="bi bi-person-plus"></i>
+                        </div>
+                        <h2 class="fw-bold mb-1">Create an Account</h2>
+                        <p class="text-muted mb-0">Register to explore services and submit requests.</p>
+                    </div>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label fw-medium">Full Name</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-person"></i></span>
+                                <input type="text" id="registerName" class="form-control" placeholder="Enter your full name">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label fw-medium">Email Address</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                                <input type="email" id="registerEmail" class="form-control" placeholder="you@example.com">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label fw-medium">Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                                <input type="password" id="registerPassword" class="form-control" placeholder="Create a password">
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary w-100 py-2 fw-semibold">
+                            Create Account
+                        </button>
+                    </form>
+
+                    <p class="text-center text-muted mt-4 mb-0">
+                        Already have an account?
+                        <a href="{% url 'login' %}" class="fw-semibold text-decoration-none">Login here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

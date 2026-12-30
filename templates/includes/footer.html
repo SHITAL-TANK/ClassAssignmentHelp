@@ -1,0 +1,79 @@
+<footer class="site-footer text-white pt-5 pb-4" id="contact">
+    <div class="container">
+        <div class="row g-4 pb-4">
+
+            <!-- Brand & About -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <span class="brand-icon brand-icon-footer d-inline-flex align-items-center justify-content-center">
+                        <i class="bi bi-mortarboard-fill"></i>
+                    </span>
+                    <h5 class="mb-0 fw-bold text-white">Class Assignment Help</h5>
+                </div>
+                <p class="footer-desc mb-3">
+                    Your trusted platform for academic support, project guidance, and transparent assignment services tailored for students.
+                </p>
+                <div class="d-flex gap-2">
+                    <span class="footer-badge"><i class="bi bi-check-circle-fill me-1"></i>Quality Support</span>
+                    <span class="footer-badge"><i class="bi bi-lock-fill me-1"></i>Confidential</span>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6 col-6">
+                <h6 class="footer-heading">Quick Links</h6>
+                <ul class="list-unstyled footer-links mb-0">
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li><a href="{% url 'home' %}#about">About Us</a></li>
+                    <li><a href="{% url 'home' %}#services">Services</a></li>
+                    <li><a href="{% url 'home' %}#how-it-works">How It Works</a></li>
+                </ul>
+            </div>
+
+            <!-- Student Portal -->
+            <div class="col-lg-3 col-md-6 col-6">
+                <h6 class="footer-heading">Student Portal</h6>
+                <ul class="list-unstyled footer-links mb-0">
+                    <li><a href="{% url 'home' %}#pricing">Pricing Overview</a></li>
+                    <li><a href="{% url 'home' %}#faq">FAQs</a></li>
+                    <li><a href="{% url 'login' %}">Customer Login</a></li>
+                    <li><a href="{% url 'register' %}">Create Account</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-heading">Contact Us</h6>
+                <ul class="list-unstyled footer-contact mb-3">
+                    <li>
+                        <i class="bi bi-envelope-fill"></i>
+                        <a href="mailto:support@classassignmenthelp.com">support@classassignmenthelp.com</a>
+                    </li>
+                    <li>
+                        <i class="bi bi-clock-fill"></i>
+                        <span>Mon – Sun: 24/7 Online Support</span>
+                    </li>
+                    <li>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Online Academic Assistance</span>
+                    </li>
+                </ul>
+                <a href="{% url 'register' %}" class="btn btn-accent btn-sm w-100">
+                    Get Started Today <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider my-3">
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 pt-1">
+            <p class="mb-0 footer-copyright">
+                &copy; {% now "Y" %} Class Assignment Help. All Rights Reserved.
+            </p>
+            <p class="mb-0 footer-copyright">
+                Built for Students &bull; Transparent Academic Support
+            </p>
+        </div>
+    </div>
+</footer>
